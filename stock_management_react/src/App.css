@@ -1,0 +1,91 @@
+@import "tailwindcss";
+/* 
+BASE
+
+*/
+ html{
+    scroll-bahavior: smooth;
+}
+body{
+    background:radial-gradient(circle at 80% 10%, #ddf6e5, #e8f8ee, #e3f6ea, #ebf6ef, white);
+    @apply  text-zinc-900 ;
+    
+}
+/* .login{
+@apply bg-gradient-to-r from-green-400 to-green-900 w-full;
+} */
+.container{
+    @apply px-4 mx-auto lg:px-8 xl:max-w-6xl ;
+}
+/* .cyber_box{
+width:40px;
+height:40px;
+background:rgba(255,255,255,0.05);
+border:1px solid #39ff88;
+border-radius:14px;
+box-shadow:0 0 10px #39ff88, 0 0 30px #39ff88,
+inset 0 0 10px rgba(57,255,136,0.3);
+position:relative;
+}
+.cyber_box::before,.cyber_box::after{
+    content:'';
+    position:absolute;
+    background:#39ff88;
+    opacity:0.3;
+}
+.cyber_box::before{
+    width:100%;
+    height:1px;
+    top:50%;
+}
+
+.cyber_box::after{
+    width:1px;
+    height:100%;
+    left:50%;
+} */
+ .hover_link:hover .link{
+@apply text-green-400;
+ }
+ .active{
+    @apply text-green-400;
+ }
+ .container{
+    @apply p-4  absolute top-[75px] left-[200px];
+ }
+ .low{
+    background: #ffedd5;
+    color: #ea580c;
+    border:1px solid #fed7aa;
+ }
+ /* .in{
+    border:1px solid #91dc7f;
+    color: #3ca023;
+   background: #d5fdcc;
+    
+ } */
+.in{
+    border:1px solid #97e5b2;
+    color: #16a34a;
+   background: #dcfce7;
+    
+ }
+   .out{
+    background: #fee2e2;
+    color: #dc2626;
+    border:1px solid #fecaca;
+ }
+ @keyframes modalSow{
+    from{
+        opacity:0;
+        transform:scale(0.95)
+        translateY(-10px);
+    }
+    to{
+        opacity:1;
+        transform:scale(1) translateY(0);
+    }
+ }
+ .modal-animation{
+    animation:modalSow 0.25s ease-out;
+ }
